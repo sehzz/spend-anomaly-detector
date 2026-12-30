@@ -100,7 +100,6 @@ Alongside the .pkl file, it generates a metadata.json file. This acts as a snaps
 
 ## Phase 3: FastAPI Prediction Service
 ### What was done
-(briefly describe what Phase 3 built — the API, what it accepts, what it returns)
 In this phase, we built a real-time REST API using FastAPI to serve the trained machine learning model. The service accepts raw, single-transaction JSON payloads, processes them through the exact same feature engineering pipeline used during training, and returns a live anomaly prediction along with a human-readable explanation.
 
 ### How it works
